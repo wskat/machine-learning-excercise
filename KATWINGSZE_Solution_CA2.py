@@ -1,5 +1,5 @@
 # CEF CA2 Assignment - Decision Tree Classifier for Telecommunications Data
-# Student: KAT Wing Sze (59385140)
+# Student: KAT Wing Sze
 
 import pandas as pd
 import numpy as np
